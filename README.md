@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Titanic Exploratory Data Analysis (EDA)
 
 ## Project Overview
@@ -64,3 +65,6 @@ Titanic dataset provided by Seaborn.
 ```python
 sns.load_dataset("titanic")
 ```
+=======
+# titanic-eda-project
+>>>>>>> f1398bbf3d567ecbdfa569a11a46dbbfac1f4656
